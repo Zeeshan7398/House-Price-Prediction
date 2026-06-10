@@ -144,7 +144,7 @@ Housing_Price_Prediction/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/Waseem2212/House_Price_Prediction.git
+git clone git clone https://github.com/Waseem2212/House_Price_Prediction.git
 ```
 
 ### Navigate to Project Directory
